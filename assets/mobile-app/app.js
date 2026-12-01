@@ -199,7 +199,7 @@
     const st = String(o.status || "").toLowerCase().replace(/\s+/g, "");
     return '<div class="list-item"><div><b>#' + esc(o.id) + " · " + esc(o.service_name) + "</b>" +
       '<div class="muted">' + esc(o.link) + " · x" + esc(o.quantity) + "</div></div>" +
-      '<div><span class="badge badge-' + esc(st) + '">' + esc(o.status) + "</span><div class="muted">' + money(o.charge) + "</div></div></div>";
+      '<div><span class="badge badge-' + esc(st) + '">' + esc(o.status) + '</span><div class="muted">' + money(o.charge) + "</div></div></div>";
   }
 
   function renderOrder() {
